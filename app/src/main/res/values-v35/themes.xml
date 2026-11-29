@@ -1,0 +1,12 @@
+<!--
+ Projet : MyLingo
+ Fichier : themes.xml
+ Description : Configuration des barres système à partir d’Android 15
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<resources>
+    <style name="Theme.MyLingo" parent="Base.Theme.MyLingo">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

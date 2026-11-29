@@ -1,0 +1,39 @@
+<!--
+ Projet : MyLingo
+ Fichier : activity_quiz.xml
+ Description : Progression, question et réponses du quiz
+ Responsable(s) :
+ - Ait Rai Salma
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/fond">
+    <include android:id="@+id/toolbar" layout="@layout/toolbar" android:layout_width="0dp" android:layout_height="?attr/actionBarSize"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/quiz_progress" android:layout_width="match_parent" android:layout_height="wrap_content"  android:textColor="@color/primaire" android:textStyle="bold" />
+            <ProgressBar android:id="@+id/quiz_bar" android:layout_width="match_parent" android:layout_height="8dp" style="?android:attr/progressBarStyleHorizontal" android:layout_marginBottom="16dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp">
+                <TextView android:id="@+id/quiz_prompt" android:layout_width="match_parent" android:layout_height="wrap_content"  android:textColor="@color/texte" android:textSize="23sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RadioGroup android:id="@+id/quiz_options" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                        <RadioButton android:id="@+id/quiz_choice_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54dp" android:paddingHorizontal="12dp" android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_option" android:textColor="@color/texte" />
+                        <RadioButton android:id="@+id/quiz_choice_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54dp" android:paddingHorizontal="12dp" android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_option" android:textColor="@color/texte" />
+                        <RadioButton android:id="@+id/quiz_choice_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54dp" android:paddingHorizontal="12dp" android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_option" android:textColor="@color/texte" />
+                        <RadioButton android:id="@+id/quiz_choice_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54dp" android:paddingHorizontal="12dp" android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_option" android:textColor="@color/texte" />
+                    </RadioGroup>
+                    <EditText android:id="@+id/quiz_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/quiz_input_hint" android:singleLine="true" android:inputType="text" android:visibility="gone" android:minHeight="48dp" />
+                </FrameLayout>
+                <TextView android:id="@+id/quiz_feedback" android:layout_width="match_parent" android:layout_height="wrap_content"  android:visibility="gone" android:layout_marginTop="12dp" android:accessibilityLiveRegion="polite" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/quiz_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/quiz_validate" android:textAllCaps="false" android:minHeight="48dp"
+                    android:background="@drawable/bg_button_rounded" android:textColor="@color/texte" android:layout_marginTop="16dp" android:enabled="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

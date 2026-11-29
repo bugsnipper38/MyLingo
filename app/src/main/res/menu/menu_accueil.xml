@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : menu_accueil.xml
+ Description : Actions de navigation
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/about" android:title="@string/about" />
+    <item android:id="@+id/quit" android:title="@string/quit" />
+</menu>

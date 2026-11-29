@@ -1,0 +1,13 @@
+<!--
+ Projet : MyLingo
+ Fichier : bg_home_hero.xml
+ Description : Bannière de l’accueil
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="315" android:startColor="#0C382E" android:centerColor="#104C3E"
+        android:endColor="#216753" />
+    <corners android:radius="26dp" />
+</shape>
+

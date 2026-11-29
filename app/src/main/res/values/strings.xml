@@ -1,0 +1,299 @@
+<!--
+ Projet : MyLingo
+ Fichier : strings.xml
+ Description : Textes et vocabulaire fictif
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<resources>
+    <string name="app_name">MyLingo</string>
+    <string name="auteur">Boukrim Hyba</string>
+    <string name="anglais">Anglais</string>
+    <string name="francais">Français</string>
+    <string name="espagnol">Espagnol</string>
+    <string name="allemand">Allemand</string>
+    <string name="italien">Italien</string>
+    <string name="home_intro">Apprendre une langue</string>
+    <string name="language">Langue à apprendre</string>
+    <string name="logo_description">Logo MyLingo</string>
+    <string name="lessons">Leçons</string>
+    <string name="start_quiz">Commencer un quiz</string>
+    <string name="quiz">Quiz</string>
+    <string name="revisions">Mes révisions</string>
+    <string name="dashboard">Tableau de bord</string>
+    <string name="result">Résultat</string>
+    <string name="shortcuts">Raccourcis</string>
+    <string name="about">À propos</string>
+    <string name="about_message">MyLingo - Développé par Boukrim Hyba - EMSI</string>
+    <string name="quit">Quitter</string>
+    <string name="quit_message">Quitter MyLingo ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="lessons_title">Leçons - %1$s</string>
+    <string name="more_content">Charger plus de contenu</string>
+    <string name="home">Retour à l’accueil</string>
+    <string name="search">Rechercher un thème</string>
+    <string name="all_levels">Tous</string>
+    <string name="beginner">Débutant</string>
+    <string name="intermediate">Intermédiaire</string>
+    <string name="select_lesson">Sélectionnez une leçon pour afficher son contenu.</string>
+    <string name="empty_lessons">Aucune leçon trouvée</string>
+    <string name="vocabulary">Vocabulaire</string>
+    <string name="translation">Traduction</string>
+    <string name="example">Exemple</string>
+    <string name="favorite">Favori</string>
+    <string name="remove_favorite">Retirer des favoris</string>
+    <string name="remove_message">Retirer cette leçon des favoris ?</string>
+    <string name="listen">Écouter la prononciation</string>
+    <string name="listen_soon">Prononciation bientôt disponible</string>
+    <string name="take_quiz">Faire le quiz</string>
+    <string name="plan_revision">Planifier une révision</string>
+    <string name="connection_error">Erreur de connexion simulée.</string>
+    <string name="greetings">Salutations</string>
+    <string name="numbers">Nombres</string>
+    <string name="family">Famille</string>
+    <string name="travel">Voyage</string>
+    <string name="colors">Couleurs</string>
+    <string name="food">Nourriture</string>
+    <string-array name="languages">
+        <item>@string/anglais</item>
+        <item>@string/francais</item>
+        <item>@string/espagnol</item>
+        <item>@string/allemand</item>
+        <item>@string/italien</item>
+    </string-array>
+    <string-array name="en_word">
+        <item>hello\ngood morning\ngood evening\ngoodbye\nsee you soon\nthank you\nplease\nexcuse me\ngood night\nhow are you?\nvery well\nnice to meet you\nwelcome\nsee you tomorrow</item>
+        <item>one\ntwo\nthree\nfour\nfive\nsix\nseven\neight\nnine\nten\neleven\ntwelve\nthirteen\nfourteen\nfifteen\ntwenty</item>
+        <item>sister\nbrother\nmother\nfather\ngrandmother\ngrandfather\naunt\nuncle\ncousin\nniece\nnephew\nparents\ndaughter\nson\ngranddaughter\ngrandson\nwife\nhusband</item>
+        <item>train station\nplatform\ndeparture\narrival\none-way ticket\nround-trip ticket\nconnection\ndelay\nluggage\nreservation\ntimetable\nticket office\nwindow seat\ncancellation</item>
+        <item>blue\nred\ngreen\nyellow\norange\npurple\nwhite\nblack\ngrey\npink\nbrown\nbeige\nlight blue\ndark green\ngold\nsilver</item>
+        <item>bread\nrice\ncheese\negg\nfruit\nvegetables\nmain course\nside dish\ndessert\nbill\nwater\nmilk\nchicken\nfish\nsoup\nsalad</item>
+    </string-array>
+    <string-array name="en_example">
+        <item>Hello, how are you?</item>
+        <item>I have two tickets.</item>
+        <item>My sister is here.</item>
+        <item>Where is the train station?</item>
+        <item>The sky is blue.</item>
+        <item>I would like some bread.</item>
+    </string-array>
+    <string-array name="es_word">
+        <item>hola\nbuenos días\nbuenas tardes\nadiós\nhasta pronto\ngracias\npor favor\nperdón\nbuenas noches\n¿cómo está?\nmuy bien\nencantado\nbienvenido\nhasta mañana</item>
+        <item>uno\ndos\ntres\ncuatro\ncinco\nseis\nsiete\nocho\nnueve\ndiez\nonce\ndoce\ntrece\ncatorce\nquince\nveinte</item>
+        <item>hermana\nhermano\nmadre\npadre\nabuela\nabuelo\ntía\ntío\nprimo o prima\nsobrina\nsobrino\npadres\nhija\nhijo\nnieta\nnieto\nesposa\nesposo</item>
+        <item>estación de tren\nandén\nsalida\nllegada\nbillete de ida\nbillete de ida y vuelta\ntransbordo\nretraso\nequipaje\nreserva\nhorario\ntaquilla\nasiento junto a la ventana\ncancelación</item>
+        <item>azul\nrojo\nverde\namarillo\nnaranja\nmorado\nblanco\nnegro\ngris\nrosa\nmarrón\nbeis\nazul claro\nverde oscuro\ndorado\nplateado</item>
+        <item>pan\narroz\nqueso\nhuevo\nfruta\nverduras\nplato principal\nguarnición\npostre\ncuenta\nagua\nleche\npollo\npescado\nsopa\nensalada</item>
+    </string-array>
+    <string-array name="es_example">
+        <item>Hola, ¿cómo estás?</item>
+        <item>Tengo dos billetes.</item>
+        <item>Mi hermana está aquí.</item>
+        <item>¿Dónde está la estación?</item>
+        <item>El cielo es azul.</item>
+        <item>Quisiera un poco de pan.</item>
+    </string-array>
+    <string-array name="fr_word">
+        <item>bonjour\nbonjour (le matin)\nbonsoir\nau revoir\nà bientôt\nmerci\ns’il vous plaît\nexcusez-moi\nbonne nuit\ncomment allez-vous ?\ntrès bien\nenchanté\nbienvenue\nà demain</item>
+        <item>un\ndeux\ntrois\nquatre\ncinq\nsix\nsept\nhuit\nneuf\ndix\nonze\ndouze\ntreize\nquatorze\nquinze\nvingt</item>
+        <item>sœur\nfrère\nmère\npère\ngrand-mère\ngrand-père\ntante\noncle\ncousin ou cousine\nnièce\nneveu\nparents\nfille\nfils\npetite-fille\npetit-fils\népouse\népoux</item>
+        <item>gare\nquai\ndépart\narrivée\nbillet aller simple\nbillet aller-retour\ncorrespondance\nretard\nbagage\nréservation\nhoraire\nguichet\nplace côté fenêtre\nannulation</item>
+        <item>bleu\nrouge\nvert\njaune\norange\nviolet\nblanc\nnoir\ngris\nrose\nmarron\nbeige\nbleu clair\nvert foncé\ndoré\nargenté</item>
+        <item>pain\nriz\nfromage\nœuf\nfruit\nlégumes\nplat principal\naccompagnement\ndessert\naddition\neau\nlait\npoulet\npoisson\nsoupe\nsalade</item>
+    </string-array>
+    <string-array name="fr_example">
+        <item>Bonjour, comment allez-vous ?</item>
+        <item>J’ai deux billets.</item>
+        <item>Ma sœur est ici.</item>
+        <item>Où se trouve la gare ?</item>
+        <item>Le ciel est bleu.</item>
+        <item>Je voudrais du pain.</item>
+    </string-array>
+    <string name="voice_word">Écouter %1$s</string>
+    <string name="voice_unavailable">La voix pour cette langue est indisponible. Vérifiez la synthèse vocale dans les paramètres Android.</string>
+    <string name="voice_loading">La voix est en cours de préparation.</string>
+    <string name="lesson_context">%1$s · %2$s</string>
+    <string name="home_continue">Commencer une leçon</string>
+    <string-array name="de_word">
+        <item>Hallo\nGuten Morgen\nGuten Abend\nAuf Wiedersehen\nBis bald\nDanke\nBitte\nEntschuldigung\nGute Nacht\nWie geht es Ihnen?\nSehr gut\nFreut mich\nWillkommen\nBis morgen</item>
+        <item>eins\nzwei\ndrei\nvier\nfünf\nsechs\nsieben\nacht\nneun\nzehn\nelf\nzwölf\ndreizehn\nvierzehn\nfünfzehn\nzwanzig</item>
+        <item>Schwester\nBruder\nMutter\nVater\nGroßmutter\nGroßvater\nTante\nOnkel\nCousin oder Cousine\nNichte\nNeffe\nEltern\nTochter\nSohn\nEnkelin\nEnkel\nEhefrau\nEhemann</item>
+        <item>Bahnhof\nBahnsteig\nAbfahrt\nAnkunft\neinfache Fahrkarte\nHin- und Rückfahrkarte\nAnschluss\nVerspätung\nGepäck\nReservierung\nFahrplan\nFahrkartenschalter\nFensterplatz\nAusfall</item>
+        <item>blau\nrot\ngrün\ngelb\norange\nviolett\nweiß\nschwarz\ngrau\nrosa\nbraun\nbeige\nhellblau\ndunkelgrün\ngoldfarben\nsilberfarben</item>
+        <item>Brot\nReis\nKäse\nEi\nObst\nGemüse\nHauptgericht\nBeilage\nNachtisch\nRechnung\nWasser\nMilch\nHähnchen\nFisch\nSuppe\nSalat</item>
+    </string-array>
+    <string-array name="it_word">
+        <item>ciao\nbuongiorno\nbuonasera\narrivederci\na presto\ngrazie\nper favore\nmi scusi\nbuonanotte\ncome sta?\nmolto bene\npiacere\nbenvenuto\na domani</item>
+        <item>uno\ndue\ntre\nquattro\ncinque\nsei\nsette\notto\nnove\ndieci\nundici\ndodici\ntredici\nquattordici\nquindici\nventi</item>
+        <item>sorella\nfratello\nmadre\npadre\nnonna\nnonno\nzia\nzio\ncugino o cugina\nnipote (femminile)\nnipote (maschile)\ngenitori\nfiglia\nfiglio\nnipotina\nnipotino\nmoglie\nmarito</item>
+        <item>stazione ferroviaria\nbinario\npartenza\narrivo\nbiglietto di sola andata\nbiglietto di andata e ritorno\ncoincidenza\nritardo\nbagaglio\nprenotazione\norario\nbiglietteria\nposto vicino al finestrino\ncancellazione</item>
+        <item>blu\nrosso\nverde\ngiallo\narancione\nviola\nbianco\nnero\ngrigio\nrosa\nmarrone\nbeige\nazzurro\nverde scuro\ndorato\nargentato</item>
+        <item>pane\nriso\nformaggio\nuovo\nfrutta\nverdure\npiatto principale\ncontorno\ndolce\nconto\nacqua\nlatte\npollo\npesce\nminestra\ninsalata</item>
+    </string-array>
+    <string-array name="de_example">
+        <item>Hallo, wie geht es Ihnen?</item>
+        <item>Ich habe zwei Fahrkarten.</item>
+        <item>Meine Schwester ist hier.</item>
+        <item>Wo ist der Bahnhof?</item>
+        <item>Der Himmel ist blau.</item>
+        <item>Ich hätte gern etwas Brot.</item>
+    </string-array>
+    <string-array name="it_example">
+        <item>Ciao, come stai?</item>
+        <item>Ho due biglietti.</item>
+        <item>Mia sorella è qui.</item>
+        <item>Dov’è la stazione?</item>
+        <item>Il cielo è blu.</item>
+        <item>Vorrei del pane.</item>
+    </string-array>
+    <string name="back_to_lessons">Retour aux thèmes</string>
+    <string name="quiz_title">Quiz - %1$s</string>
+    <string name="quiz_progress">Question %1$d/%2$d</string>
+    <string name="quiz_input_hint">Écris le mot manquant</string>
+    <string name="quiz_validate">Valider</string>
+    <string name="quiz_next">Suivant</string>
+    <string name="quiz_finish">Terminer</string>
+    <string name="quiz_restart">Recommencer</string>
+    <string name="quiz_abandon">Abandonner</string>
+    <string name="quiz_quit">Quitter le quiz ?</string>
+    <string name="quiz_quit_message">La progression de ce quiz sera perdue.</string>
+    <string name="quiz_restart_message">Commencer un nouveau quiz ?</string>
+    <string name="quiz_prompt_word">Quel mot correspond à « %1$s » en %2$s ?</string>
+    <string name="quiz_prompt_sentence">%1$s\nIndice : %2$s</string>
+    <string name="quiz_explanation">« %1$s » correspond à « %2$s ».</string>
+    <string name="quiz_feedback_right">Bonne réponse !\n%1$s</string>
+    <string name="quiz_feedback_wrong">Mauvaise réponse. La bonne réponse est « %1$s ».\n%2$s</string>
+    <string name="quiz_correction">%1$s | %2$s | %3$s</string>
+    <string name="quiz_no_questions">Aucune question disponible pour cette leçon.</string>
+    <string name="save_error">Impossible de sauvegarder. Réessaie.</string>
+    <string name="quiz_language_en">anglais</string>
+    <string name="quiz_language_es">espagnol</string>
+    <string name="quiz_language_fr">français</string>
+    <string name="quiz_language_de">allemand</string>
+    <string name="quiz_language_it">italien</string>
+    <string name="revision_title">Mes révisions - %1$s</string>
+    <string name="revision_choose">Choisir une leçon</string>
+    <string name="revision_lesson">Leçon à réviser</string>
+    <string name="revision_date">Choisir la date</string>
+    <string name="revision_time">Choisir l’heure</string>
+    <string name="revision_reminder">Me rappeler par notification</string>
+    <string name="revision_add">Ajouter la séance</string>
+    <string name="revision_save">Enregistrer</string>
+    <string name="revision_suggest">Planning conseillé</string>
+    <string name="revision_empty">Aucune séance programmée</string>
+    <string name="revision_edit">Modifier</string>
+    <string name="revision_delete">Supprimer</string>
+    <string name="revision_clear">Tout supprimer</string>
+    <string name="revision_edit_confirm">Enregistrer les modifications de cette séance ?</string>
+    <string name="revision_delete_confirm">Supprimer cette séance ?</string>
+    <string name="revision_clear_confirm">Supprimer toutes les séances de révision ?</string>
+    <string name="revision_missing">Choisis une leçon, une date et une heure.</string>
+    <string name="revision_missing_lesson">Choisis une leçon.</string>
+    <string name="revision_past">Choisis une date et une heure futures.</string>
+    <string name="revision_row">%1$s - %2$s à %3$s</string>
+    <string name="revision_suggest_message">Ajouter ces trois séances pour « %1$s » ?\n\n%2$s</string>
+    <string name="revision_schedule_slot">%1$s à %2$s</string>
+    <string name="revision_notification_permission">Notifications indisponibles. La séance a été enregistrée.</string>
+    <string name="revision_notification_channel">Rappels de révision</string>
+    <string name="revision_notification_title">Rappel MyLingo</string>
+    <string name="revision_notification_body">C’est le moment de réviser « %1$s ».</string>
+    <string-array name="quiz_en_examples">
+        <item>It is 7 p.m. — ___.</item>
+        <item>I am leaving now. ___!</item>
+        <item>Two plus one equals ___.</item>
+        <item>Two plus two equals ___.</item>
+        <item>She is my ___.</item>
+        <item>He is my ___.</item>
+        <item>The ___ is scheduled for noon.</item>
+        <item>The ___ is expected at 3 p.m.</item>
+        <item>Grass is ___.</item>
+        <item>A ripe lemon is ___.</item>
+        <item>This pizza has a lot of ___.</item>
+        <item>I crack an ___ into the bowl.</item>
+    </string-array>
+    <string-array name="quiz_es_examples">
+        <item>Ya es tarde. — ___.</item>
+        <item>Me voy ahora. ¡___!</item>
+        <item>Dos más uno son ___.</item>
+        <item>Dos más dos son ___.</item>
+        <item>Ella es mi ___.</item>
+        <item>Él es mi ___.</item>
+        <item>La ___ está prevista para el mediodía.</item>
+        <item>La ___ está prevista para las tres.</item>
+        <item>La hierba es ___.</item>
+        <item>Un limón maduro es ___.</item>
+        <item>Esta pizza tiene mucho ___.</item>
+        <item>Rompo un ___ en el bol.</item>
+    </string-array>
+    <string-array name="quiz_de_examples">
+        <item>Es ist schon spät. — ___.</item>
+        <item>Ich gehe jetzt. ___!</item>
+        <item>Zwei plus eins ist ___.</item>
+        <item>Zwei plus zwei ist ___.</item>
+        <item>Sie ist meine ___.</item>
+        <item>Er ist mein ___.</item>
+        <item>Die ___ ist für zwölf Uhr geplant.</item>
+        <item>Die ___ ist um drei Uhr geplant.</item>
+        <item>Gras ist ___.</item>
+        <item>Eine reife Zitrone ist ___.</item>
+        <item>Auf dieser Pizza ist viel ___.</item>
+        <item>Ich schlage ein ___ in die Schüssel.</item>
+    </string-array>
+    <string-array name="quiz_it_examples">
+        <item>È già tardi. — ___.</item>
+        <item>Adesso vado via. ___!</item>
+        <item>Due più uno fa ___.</item>
+        <item>Due più due fa ___.</item>
+        <item>Lei è mia ___.</item>
+        <item>Lui è mio ___.</item>
+        <item>La ___ è prevista a mezzogiorno.</item>
+        <item>L’___ è previsto per le tre.</item>
+        <item>L’erba è ___.</item>
+        <item>Un limone maturo è ___.</item>
+        <item>Questa pizza ha molto ___.</item>
+        <item>Rompo un ___ nella ciotola.</item>
+    </string-array>
+    <string-array name="quiz_fr_examples">
+        <item>Il est déjà tard. — ___.</item>
+        <item>Je pars maintenant. ___ !</item>
+        <item>Deux plus un font ___.</item>
+        <item>Deux plus deux font ___.</item>
+        <item>Elle est ma ___.</item>
+        <item>Il est mon ___.</item>
+        <item>Le ___ est prévu à midi.</item>
+        <item>L’___ est prévue à quinze heures.</item>
+        <item>La couleur de l’herbe est le ___.</item>
+        <item>Un citron mûr est ___.</item>
+        <item>Cette pizza contient beaucoup de ___.</item>
+        <item>Je casse un ___ dans le bol.</item>
+    </string-array>
+    <string-array name="quiz_fr_hints">
+        <item>Il est déjà tard. — Bonsoir.</item>
+        <item>Je pars maintenant. Au revoir !</item>
+        <item>Deux plus un font trois.</item>
+        <item>Deux plus deux font quatre.</item>
+        <item>Elle est ma mère.</item>
+        <item>Il est mon père.</item>
+        <item>Le départ est prévu à midi.</item>
+        <item>L’arrivée est prévue à quinze heures.</item>
+        <item>L’herbe est verte.</item>
+        <item>Un citron mûr est jaune.</item>
+        <item>Cette pizza contient beaucoup de fromage.</item>
+        <item>Je casse un œuf dans le bol.</item>
+    </string-array>
+    <string-array name="quiz_en_hints">
+        <item>It is already late. — Good evening.</item>
+        <item>I am leaving now. Goodbye!</item>
+        <item>Two plus one equals three.</item>
+        <item>Two plus two equals four.</item>
+        <item>She is my mother.</item>
+        <item>He is my father.</item>
+        <item>Departure is scheduled for noon.</item>
+        <item>Arrival is expected at 3 p.m.</item>
+        <item>Grass is green.</item>
+        <item>A ripe lemon is yellow.</item>
+        <item>This pizza has a lot of cheese.</item>
+        <item>I crack an egg into the bowl.</item>
+    </string-array>
+</resources>

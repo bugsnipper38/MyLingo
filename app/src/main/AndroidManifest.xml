@@ -1,0 +1,30 @@
+<!--
+ Projet : MyLingo
+ Fichier : AndroidManifest.xml
+ Description : Déclaration des activités
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+    <application android:label="@string/app_name" android:icon="@drawable/ic_logo"
+        android:theme="@style/Theme.MyLingo">
+        <activity android:name=".AccueilActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LeconsActivity" android:parentActivityName=".AccueilActivity" />
+        <activity android:name=".QuizActivity" android:parentActivityName=".AccueilActivity" />
+        <activity android:name=".RevisionsActivity" android:parentActivityName=".AccueilActivity" />
+        <activity android:name=".DashboardActivity" />
+        <activity android:name=".ResultatActivity" />
+        <receiver android:name=".RappelReceiver" android:exported="false" />
+    </application>
+</manifest>

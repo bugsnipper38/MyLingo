@@ -1,0 +1,18 @@
+<!--
+ Projet : MyLingo
+ Fichier : themes.xml
+ Description : Thème Material Components
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<resources>
+    <style name="Base.Theme.MyLingo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaire</item>
+        <item name="colorPrimaryVariant">@color/primaire_foncee</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/primaire_foncee</item>
+        <item name="android:navigationBarColor">@color/primaire_foncee</item>
+    </style>
+    <style name="Theme.MyLingo" parent="Base.Theme.MyLingo" />
+</resources>

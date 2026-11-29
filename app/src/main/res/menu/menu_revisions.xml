@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : menu_revisions.xml
+ Description : Actions de l’écran
+ Responsable(s) :
+ - Ait Rai Salma
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/revision_clear" android:title="@string/revision_clear" />
+    <item android:id="@+id/revision_home" android:title="@string/home" />
+</menu>

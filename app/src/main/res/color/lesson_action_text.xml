@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : lesson_action_text.xml
+ Description : Couleur du texte selon l’état du bouton
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="@color/texte_secondaire" />
+    <item android:color="@color/sur_bouton_principal" />
+</selector>
