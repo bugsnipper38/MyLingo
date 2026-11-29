@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : menu_quiz.xml
+ Description : Actions de l’écran
+ Responsable(s) :
+ - Ait Rai Salma
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/quiz_restart" android:title="@string/quiz_restart" />
+    <item android:id="@+id/quiz_abandon" android:title="@string/quiz_abandon" />
+</menu>

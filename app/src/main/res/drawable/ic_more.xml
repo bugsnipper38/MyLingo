@@ -1,0 +1,12 @@
+<!--
+ Projet : MyLingo
+ Fichier : ic_more.xml
+ Description : Icône vectorielle
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@color/primaire" android:fillType="evenOdd"
+        android:pathData="M3,10H7V14H3ZM10,10H14V14H10ZM17,10H21V14H17Z" />
+</vector>

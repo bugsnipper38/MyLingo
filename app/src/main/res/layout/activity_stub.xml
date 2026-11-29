@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : activity_stub.xml
+ Description : Écran réservé aux prochaines étapes
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/toolbar" />
+    <TextView android:id="@+id/stub_title" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:textColor="@color/texte" android:textSize="22sp" />
+</LinearLayout>

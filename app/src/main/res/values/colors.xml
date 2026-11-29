@@ -1,0 +1,24 @@
+<!--
+ Projet : MyLingo
+ Fichier : colors.xml
+ Description : Palette de MyLingo
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<resources>
+    <color name="primaire">#14614F</color>
+    <color name="primaire_foncee">#0D392F</color>
+    <color name="accent">#27644C</color>
+    <color name="fond">#F4F7F3</color>
+    <color name="texte">#16332A</color>
+    <color name="gris">#D9E4DA</color>
+    <color name="carte">#FFFFFF</color>
+    <color name="bouton_secondaire">#E8F2E6</color>
+    <color name="bouton_principal">#D3F39A</color>
+    <color name="sur_bouton_principal">#203B24</color>
+    <color name="tuile_menthe">#DDF3E8</color>
+    <color name="tuile_peche">#F9EBDD</color>
+    <color name="tuile_bleue">#E1EFF0</color>
+    <color name="texte_secondaire">#50665C</color>
+    <color name="quiz_selection">#D6EFDA</color>
+</resources>

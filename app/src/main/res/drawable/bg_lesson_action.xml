@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : bg_lesson_action.xml
+ Description : États du bouton de quiz
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@drawable/bg_button_rounded" />
+    <item android:drawable="@drawable/bg_button_primary" />
+</selector>

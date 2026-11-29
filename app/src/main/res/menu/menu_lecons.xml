@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : menu_lecons.xml
+ Description : Actions de navigation
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/more_content" android:title="@string/more_content" />
+    <item android:id="@+id/home" android:title="@string/home" />
+</menu>

@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : bg_hero_icon.xml
+ Description : Fond de l’icône de la bannière
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#32FFFFFF" />
+    <corners android:radius="16dp" />
+</shape>

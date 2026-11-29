@@ -1,0 +1,25 @@
+<!--
+ Projet : MyLingo
+ Fichier : item_vocabulaire.xml
+ Description : Mot, traduction et lecture audio
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:minHeight="68dp" android:orientation="horizontal"
+    android:paddingVertical="8dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical" android:paddingEnd="12dp">
+        <TextView android:id="@+id/word" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="@color/texte" android:textSize="18sp"
+            android:fontFamily="sans-serif-medium" />
+        <TextView android:id="@+id/word_translation" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="3dp"
+            android:textColor="@color/texte_secondaire" android:textSize="15sp" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/speak_word"
+        android:layout_width="48dp" android:layout_height="48dp"
+        android:background="@drawable/bg_button_rounded" android:src="@drawable/ic_volume"
+        android:padding="12dp" android:scaleType="fitCenter" />
+</LinearLayout>

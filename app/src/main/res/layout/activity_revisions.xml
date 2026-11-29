@@ -1,0 +1,29 @@
+<!--
+ Projet : MyLingo
+ Fichier : activity_revisions.xml
+ Description : Formulaire et liste des séances de révision
+ Responsable(s) :
+ - Ait Rai Salma
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/fond">
+    <include layout="@layout/toolbar" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="12dp">
+        <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.55" android:fillViewport="false">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/revision_lesson" android:labelFor="@id/revision_lessons" />
+                <Spinner android:id="@+id/revision_lessons" android:layout_width="match_parent" android:layout_height="48dp"  />
+                <EditText android:id="@+id/revision_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/revision_date" android:singleLine="true" android:focusable="false" android:clickable="true" android:cursorVisible="false" android:minHeight="48dp" />
+                <EditText android:id="@+id/revision_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/revision_time" android:singleLine="true" android:focusable="false" android:clickable="true" android:cursorVisible="false" android:minHeight="48dp" />
+                <CheckBox android:id="@+id/revision_reminder" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/revision_reminder" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/revision_save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/revision_add" android:textAllCaps="false" android:minHeight="48dp"
+                    android:background="@drawable/bg_button_rounded" android:textColor="@color/texte"  />
+                <androidx.appcompat.widget.AppCompatButton android:id="@+id/revision_suggest" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/revision_suggest" android:textAllCaps="false" android:minHeight="48dp"
+                    android:background="@drawable/bg_button_rounded" android:textColor="@color/texte" android:layout_marginTop="8dp" />
+            </LinearLayout>
+        </ScrollView>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="10dp" android:background="@drawable/bg_card">
+            <ListView android:id="@+id/revision_list" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="8dp" />
+            <TextView android:id="@+id/revision_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/revision_empty" android:gravity="center" android:padding="12dp" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<!--
+ Projet : MyLingo
+ Fichier : popup_accueil.xml
+ Description : Actions de navigation
+ Responsable(s) :
+ - Boukrim Hyba
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/lessons" android:title="@string/lessons" />
+    <item android:id="@+id/quiz" android:title="@string/quiz" />
+    <item android:id="@+id/revisions" android:title="@string/revisions" />
+    <item android:id="@+id/dashboard" android:title="@string/dashboard" />
+</menu>
