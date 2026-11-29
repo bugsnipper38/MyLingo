@@ -22,6 +22,8 @@ public final class RappelReceiver extends BroadcastReceiver {
         try (DatabaseHelper base = new DatabaseHelper(contexte);
              Cursor entree = base.getRevision(id)) {
             if (entree.moveToFirst() && entree.getInt(entree.getColumnIndexOrThrow("rappel")) == 1
+                    && Constantes.STATUT_PLANIFIEE.equals(
+                            entree.getString(entree.getColumnIndexOrThrow("statut")))
                     && entree.getLong(entree.getColumnIndexOrThrow("timestamp")) <= System.currentTimeMillis()) {
                 NotificationHelper.afficher(contexte, id,
                         entree.getString(entree.getColumnIndexOrThrow("langue")),

@@ -12,7 +12,7 @@
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
     </queries>
-    <application android:label="@string/app_name" android:icon="@drawable/ic_logo"
+    <application android:name=".MyLingoApp" android:label="@string/app_name" android:icon="@drawable/ic_logo"
         android:theme="@style/Theme.MyLingo">
         <activity android:name=".AccueilActivity" android:exported="true">
             <intent-filter>
@@ -23,7 +23,7 @@
         <activity android:name=".LeconsActivity" android:parentActivityName=".AccueilActivity" />
         <activity android:name=".QuizActivity" android:parentActivityName=".AccueilActivity" />
         <activity android:name=".RevisionsActivity" android:parentActivityName=".AccueilActivity" />
-        <activity android:name=".DashboardActivity" />
+        <activity android:name=".DashboardActivity" android:parentActivityName=".AccueilActivity" />
         <activity android:name=".ResultatActivity" />
         <receiver android:name=".RappelReceiver" android:exported="false" />
     </application>

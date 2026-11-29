@@ -1,0 +1,11 @@
+<!--
+ Projet : MyLingo
+ Fichier : menu_dashboard.xml
+ Description : Ressource de présentation des résultats et statistiques
+ Responsable(s) :
+ - Zarria Abderrahman
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:id="@+id/dashboard_reset" android:title="@string/dash_reset" />
+        <item android:id="@+id/dashboard_menu_home" android:title="@string/home" />
+</menu>

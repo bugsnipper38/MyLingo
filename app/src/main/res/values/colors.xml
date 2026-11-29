@@ -21,4 +21,8 @@
     <color name="tuile_bleue">#E1EFF0</color>
     <color name="texte_secondaire">#50665C</color>
     <color name="quiz_selection">#D6EFDA</color>
+    <color name="stat_success">#19634D</color>
+    <color name="stat_warning">#8B460B</color>
+    <color name="stat_warning_bg">#FFF0D9</color>
+    <color name="stat_chart_bar">#A8CBB5</color>
 </resources>

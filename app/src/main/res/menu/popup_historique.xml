@@ -1,0 +1,12 @@
+<!--
+ Projet : MyLingo
+ Fichier : popup_historique.xml
+ Description : Ressource de présentation des résultats et statistiques
+ Responsable(s) :
+ - Zarria Abderrahman
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:id="@+id/history_all" android:title="@string/dash_filter_all" />
+        <item android:id="@+id/history_week" android:title="@string/dash_filter_week" />
+        <item android:id="@+id/history_best" android:title="@string/dash_filter_best" />
+</menu>

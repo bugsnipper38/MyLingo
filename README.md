@@ -2,7 +2,7 @@
 
 Responsable : Boukrim Hyba
 
-Projet de TP1 Android à l’EMSI. L’accueil et les leçons sont fonctionnels. Quiz et Révisions sont fonctionnels. Tableau de bord et Résultat servent de points d’entrée pour les étapes suivantes. Le vocabulaire est fictif et les favoris sont conservés dans l’état de l’écran pendant sa recréation.
+Projet de TP1 Android à l’EMSI. L’accueil et les leçons sont fonctionnels. Quiz, Révisions, Résultat et Tableau de bord sont intégrés. Le vocabulaire est fictif et les favoris sont conservés dans l’état de l’écran pendant sa recréation.
 
 ## Arborescence
 
@@ -71,6 +71,48 @@ Chemins depuis la racine du projet Android.
 - `app/src/main/res/menu/popup_seance.xml`
 - `app/src/main/res/drawable/bg_option.xml`
 - `app/src/main/res/drawable/bg_option_selected.xml`
+- `app/src/main/res/values/strings.xml`
+- `app/src/main/res/values/colors.xml`
+- `app/src/main/res/values-night/colors.xml`
+- `app/src/main/AndroidManifest.xml`
+
+## Résultat, tableau de bord et discipline
+
+Responsable des écrans F5 et F6 : Zarria Abderrahman.
+
+SQLite v2 conserve `score` et `reponse_quiz`. La migration de `revision` ajoute `statut`, `date_realisation` et `penalite` aux séances existantes, initialement planifiées. `usage_quotidien` cumule les secondes par date ISO et `parametre` conserve l’objectif quotidien. Le temps est mesuré au premier plan et réparti par jour.
+
+- **Discipline.** Une séance devient **Faite** uniquement à sa date prévue. Termine un quiz de la leçon ce jour-là ou utilise **Marquer comme faite** dans **Mes révisions**. Un quiz général valide les séances du jour de la langue choisie. Après minuit, une séance toujours planifiée devient **Manquée** et vaut 5 points de pénalité. Le score global est la moyenne des pourcentages de quiz moins les pénalités, au minimum zéro.
+- **Résultat.** Termine un quiz, vérifie le score et les corrections, active **Afficher seulement les erreurs**, puis pivote l’écran. **Partager mon résultat** ouvre le sélecteur Android. En dessous de 70 %, **Planifier une révision** s’affiche.
+- **Tableau de bord.** Passe au moins une minute dans l’application, mets-la en arrière-plan et rouvre le tableau de bord. Vérifie l’activité du jour, le graphique, la série de jours et la progression. Change l’objectif, rouvre le tableau et vérifie la valeur. Le filtre **Meilleurs scores** affiche jusqu’à dix résultats triés par pourcentage.
+- **Réinitialisation.** Dans le menu du tableau de bord, la confirmation efface les quiz, leurs réponses et le temps d’usage. Elle conserve les séances, leurs pénalités et l’objectif.
+- **Migration.** Installe l’APK sur la version v1 avec la même signature. Vérifie que les révisions existantes apparaissent. Une séance déjà passée doit apparaître comme **Manquée**, avec une pénalité cumulée de cinq points par séance. Le tableau de bord affiche un avertissement à la première consultation dans la même session d’application.
+
+### Chemins des fichiers F5 et F6
+
+- `app/src/main/java/com/emsi/mylingo/ResultatActivity.java`
+- `app/src/main/java/com/emsi/mylingo/DashboardActivity.java`
+- `app/src/main/java/com/emsi/mylingo/MyLingoApp.java`
+- `app/src/main/java/com/emsi/mylingo/ActivityChartView.java`
+- `app/src/main/java/com/emsi/mylingo/ReglesPenalite.java`
+- `app/src/main/java/com/emsi/mylingo/DatabaseHelper.java`
+- `app/src/main/java/com/emsi/mylingo/Constantes.java`
+- `app/src/main/java/com/emsi/mylingo/QuizActivity.java`
+- `app/src/main/java/com/emsi/mylingo/RevisionsActivity.java`
+- `app/src/main/java/com/emsi/mylingo/RappelReceiver.java`
+- `app/src/main/res/layout/activity_resultat.xml`
+- `app/src/main/res/layout/activity_dashboard.xml`
+- `app/src/main/res/layout/item_historique.xml`
+- `app/src/main/res/menu/menu_resultat.xml`
+- `app/src/main/res/menu/menu_dashboard.xml`
+- `app/src/main/res/menu/popup_historique.xml`
+- `app/src/main/res/menu/popup_seance.xml`
+- `app/src/main/res/drawable/bg_stat_card.xml`
+- `app/src/main/res/drawable/ic_share.xml`
+- `app/src/main/res/drawable/ic_trophy.xml`
+- `app/src/main/res/drawable/ic_flame.xml`
+- `app/src/main/res/drawable/ic_warning.xml`
+- `app/src/main/res/drawable/ic_chart.xml`
 - `app/src/main/res/values/strings.xml`
 - `app/src/main/res/values/colors.xml`
 - `app/src/main/res/values-night/colors.xml`

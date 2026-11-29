@@ -287,6 +287,7 @@ public final class QuizActivity extends AppCompatActivity {
             db.beginTransaction();
             try {
                 long id = base.insererScore(langue, leconId, titre, score, questions.size(), maintenant);
+                base.validerRevisionsDuJour(langue, leconId);
                 for (int i = 0; i < questions.size(); i++) {
                     Question question = questions.get(i);
                     String reponse = reponses.get(i);

@@ -16,6 +16,10 @@ public final class Constantes {
     public static final String EXTRA_TOTAL = "total";
     public static final String EXTRA_CORRECTIONS = "corrections";
 
+    public static final String STATUT_PLANIFIEE = "PLANIFIEE";
+    public static final String STATUT_FAITE = "FAITE";
+    public static final String STATUT_MANQUEE = "MANQUEE";
+
     private Constantes() {
     }
 }

@@ -8,4 +8,5 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:id="@+id/revision_edit" android:title="@string/revision_edit" />
     <item android:id="@+id/revision_delete" android:title="@string/revision_delete" />
+    <item android:id="@+id/revision_mark_done" android:title="@string/revision_mark_done" />
 </menu>

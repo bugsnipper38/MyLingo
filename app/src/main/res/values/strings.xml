@@ -296,4 +296,75 @@
         <item>This pizza has a lot of cheese.</item>
         <item>I crack an egg into the bowl.</item>
     </string-array>
+    <string name="revision_row_status">%1$s - %2$s à %3$s [%4$s]</string>
+    <string name="revision_done">Faite</string>
+    <string name="revision_missed">Manquée</string>
+    <string name="revision_pending">À faire</string>
+    <string name="revision_mark_done">Marquer comme faite</string>
+    <string name="revision_only_today">Une séance planifiée peut être validée uniquement le jour prévu.</string>
+    <string name="revision_locked">Une séance faite ou manquée ne peut plus être modifiée.</string>
+    <string name="stats_value">%1$d</string>
+    <string name="stats_minutes">%1$d min</string>
+    <string name="stats_pct">%1$d %%</string>
+    <string name="stats_pct_decimal">%1$.1f %%</string>
+    <string name="stats_global_value">%1$.1f/100</string>
+    <string name="stats_points">-%1$d points</string>
+    <string name="stats_score">%1$d/%2$d</string>
+    <string name="stat_language">Langue</string>
+    <string name="stat_lesson">Leçon</string>
+    <string name="stat_correct">Bonnes réponses</string>
+    <string name="stat_wrong">Mauvaises réponses</string>
+    <string name="stat_pct">Pourcentage</string>
+    <string name="stat_best">Meilleur score</string>
+    <string name="stats_all_lessons">Toutes les leçons</string>
+    <string name="result_excellent">Excellent !</string>
+    <string name="result_good">Bien !</string>
+    <string name="result_review">À revoir</string>
+    <string name="result_record">Nouveau record !</string>
+    <string name="result_penalty">%1$d séance(s) manquée(s) : -%2$d points - Score global : %3$.1f/100</string>
+    <string name="result_share">Partager mon résultat</string>
+    <string name="result_share_title">Partager via</string>
+    <string name="result_share_text">J’ai obtenu %1$d/%2$d (%3$d %%) en %4$s - %5$s sur MyLingo !</string>
+    <string name="result_corrections">Corrections</string>
+    <string name="result_errors_only">Afficher seulement les erreurs</string>
+    <string name="result_empty">Aucune correction à afficher</string>
+    <string name="dash_today">Aujourd’hui : %1$d min</string>
+    <string name="dash_goal">Objectif quotidien</string>
+    <string name="dash_goal_progress">%1$d/%2$d min (%3$d %%)</string>
+    <string name="dash_chart">Activité cette semaine</string>
+    <string name="dash_statistics">Statistiques</string>
+    <string name="dash_week">Temps total de la semaine</string>
+    <string name="dash_worst">Plus faible score</string>
+    <string name="dash_average">Moyenne</string>
+    <string name="dash_quizzes">Quiz terminés</string>
+    <string name="dash_streak">Jours consécutifs</string>
+    <string name="dash_discipline">Discipline et pénalités</string>
+    <string name="dash_done">Séances faites</string>
+    <string name="dash_missed">Séances manquées</string>
+    <string name="dash_pending">Séances à venir</string>
+    <string name="dash_penalties">Pénalités cumulées</string>
+    <string name="dash_global">Score global</string>
+    <string name="dash_history">Historique des quiz</string>
+    <string name="dash_filter">Filtrer</string>
+    <string name="dash_filter_current">Filtrer · %1$s</string>
+    <string name="dash_filter_all">Tous</string>
+    <string name="dash_filter_week">Cette semaine</string>
+    <string name="dash_filter_best">Meilleurs scores</string>
+    <string name="dash_history_empty">Aucun quiz terminé</string>
+    <string name="dash_history_title">%1$s - %2$s</string>
+    <string name="dash_history_detail">%1$d/%2$d · %3$d %% · %4$s</string>
+    <string name="dash_reset">Réinitialiser les statistiques</string>
+    <string name="dash_reset_confirm">Effacer les scores, les réponses et le temps d’utilisation ? Les révisions et leurs pénalités seront conservées.</string>
+    <string name="dash_missed_warning">Vous avez manqué %1$d révision(s) : -%2$d points.</string>
+    <string name="dash_chart_summary">Minutes du lundi au dimanche : %1$d, %2$d, %3$d, %4$d, %5$d, %6$d, %7$d.</string>
+    <string-array name="dash_chart_days">
+        <item>L</item>
+        <item>M</item>
+        <item>M</item>
+        <item>J</item>
+        <item>V</item>
+        <item>S</item>
+        <item>D</item>
+    </string-array>
+    <string name="result_correction_line">%1$s\nTa réponse : %2$s\nBonne réponse : %3$s</string>
 </resources>

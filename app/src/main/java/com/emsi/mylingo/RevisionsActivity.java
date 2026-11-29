@@ -254,6 +254,7 @@ public final class RevisionsActivity extends AppCompatActivity {
     }
 
     private void recharger() {
+        ((MyLingoApp) getApplication()).actualiserSeancesManquees();
         seances.clear();
         adapter.setNotifyOnChange(false);
         adapter.clear();
@@ -262,12 +263,28 @@ public final class RevisionsActivity extends AppCompatActivity {
                 Seance seance = new Seance(curseur);
                 if (langue.equals(seance.langue)) {
                     seances.add(seance);
-                    adapter.add(getString(R.string.revision_row, seance.titre,
-                            seance.date, seance.heure));
+                    adapter.add(getString(R.string.revision_row_status, seance.titre,
+                            seance.date, seance.heure, getString(libelleStatut(seance.statut))));
                 }
             }
         }
         adapter.notifyDataSetChanged();
+    }
+
+    private static int libelleStatut(String statut) {
+        if (Constantes.STATUT_FAITE.equals(statut)) {
+            return R.string.revision_done;
+        }
+        if (Constantes.STATUT_MANQUEE.equals(statut)) {
+            return R.string.revision_missed;
+        }
+        return R.string.revision_pending;
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        recharger();
     }
 
     private void ouvrirMenuSeance(View vue, Seance seance) {
@@ -275,7 +292,20 @@ public final class RevisionsActivity extends AppCompatActivity {
         menu.inflate(R.menu.popup_seance);
         menu.setOnMenuItemClickListener(item -> {
             int id = item.getItemId();
+            if (id == R.id.revision_mark_done) {
+                if (base.marquerRevisionFaite(seance.id)) {
+                    NotificationHelper.annuler(this, seance.id);
+                } else {
+                    informer(R.string.revision_only_today);
+                }
+                recharger();
+                return true;
+            }
             if (id == R.id.revision_edit) {
+                if (!Constantes.STATUT_PLANIFIEE.equals(seance.statut)) {
+                    informer(R.string.revision_locked);
+                    return true;
+                }
                 edition = seance.id;
                 langueFormulaire = seance.langue;
                 leconChoisie = seance.leconId;
@@ -465,6 +495,7 @@ public final class RevisionsActivity extends AppCompatActivity {
         final String heure;
         final long timestamp;
         final boolean rappel;
+        final String statut;
 
         Seance(Cursor curseur) {
             id = curseur.getLong(curseur.getColumnIndexOrThrow("id"));
@@ -475,6 +506,7 @@ public final class RevisionsActivity extends AppCompatActivity {
             heure = curseur.getString(curseur.getColumnIndexOrThrow("heure"));
             timestamp = curseur.getLong(curseur.getColumnIndexOrThrow("timestamp"));
             rappel = curseur.getInt(curseur.getColumnIndexOrThrow("rappel")) == 1;
+            statut = curseur.getString(curseur.getColumnIndexOrThrow("statut"));
         }
     }
 }
